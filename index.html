@@ -180,6 +180,7 @@ document.getElementById('pad').onclick=e=>{
   show();
 };
 show();
+if('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');
 </script>
 </body>
 </html>
